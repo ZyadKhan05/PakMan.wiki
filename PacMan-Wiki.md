@@ -1,3 +1,3 @@
 Welcome to the PacManJaxaFX wiki!
 
-Cool...
+Cool... this could be useful.
